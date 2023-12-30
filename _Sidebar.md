@@ -6,4 +6,5 @@
 
 * [Create Folder Structure](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Create-folder-structure)
 * [Instal Nuget Packages](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Instal-Nuget-Packages)
-* [Testing 123](link)
+* [Create Coupon and CouponDTO](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Create-Coupon-and-CouponDTO)
+* [Create AppDbContext](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Create-AppDbContext)
