@@ -5,7 +5,7 @@
 using Services.CouponAPI.Models;
 using Microsoft.EntityFrameworkCore;
 
-namespace Lumina.Services.CouponAPI.Data
+namespace Services.CouponAPI.Data
 {
     public class AppDbContext : DbContext
     {
