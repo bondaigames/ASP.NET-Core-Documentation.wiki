@@ -2,7 +2,7 @@
 
 ```
 "ConnectionStrings": {
-  "DefaultConnection": "Server=(Localdb)\\MSSQLLocalDB;Database=Coupon;Trusted_Connection=True,TrueServerCertificate=True"
+  "DefaultConnection": "Server=(Localdb)\\MSSQLLocalDB;Database=Coupon;Trusted_Connection=True;TrustServerCertificate=True;Integrated Security=true"
 }
 ```
 
