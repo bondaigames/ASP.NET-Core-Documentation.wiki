@@ -38,3 +38,10 @@ namespace Services.CouponAPI.Data
 }
 
 ```
+
+- Add data to database
+
+```
+add-migration SeedCouponTables
+update-database
+```
