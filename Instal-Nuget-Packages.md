@@ -1,4 +1,4 @@
-- **AutoMapper **by Jummy Bogard
+- **AutoMapper** by Jummy Bogard
 - **AutoMapper.Extensions.Microsoft.DependencyInjection** by Jummy Bogard
 - **Microsoft.EntityFrameworkCore.SqlServer** by Microsoft
 - **Microsoft.EntityFrameworkCore** by Microsoft
