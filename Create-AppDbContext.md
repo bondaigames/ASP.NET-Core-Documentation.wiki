@@ -1,7 +1,8 @@
 - Create **Data** folder
 - Create class AppDbContext.cs
 
-`using Lumina.Services.CouponAPI.Models;
+`
+using Lumina.Services.CouponAPI.Models;
 using Microsoft.EntityFrameworkCore;
 
 namespace Lumina.Services.CouponAPI.Data
