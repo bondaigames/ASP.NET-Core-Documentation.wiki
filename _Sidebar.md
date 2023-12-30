@@ -9,3 +9,5 @@
 * [Create Coupon and CouponDTO](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Create-Coupon-and-CouponDTO)
 * [Create AppDbContext](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Create-AppDbContext)
 * [Create Coupon API Database](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Create-Coupon-API-Database)
+* [Seed Database](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Seed-Database)
+* [Apply Migration](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Add-Migration)
