@@ -1,5 +1,5 @@
 - Create Coupon.cs in Model
-
+```
 using System.ComponentModel.DataAnnotations;
 
 namespace Services.CouponAPI.Models
@@ -15,10 +15,11 @@ namespace Services.CouponAPI.Models
         public int MinAmount { get; set; }
     }
 }
-
+```
 - Create CouponDto.cs in Model\Dto
 
-`using System.ComponentModel.DataAnnotations;
+```
+using System.ComponentModel.DataAnnotations;
 
 namespace Services.CouponAPI.Models.Dto
 {
@@ -30,4 +31,4 @@ namespace Services.CouponAPI.Models.Dto
         public int MinAmount { get; set; }
     }
 }
-`
+```
