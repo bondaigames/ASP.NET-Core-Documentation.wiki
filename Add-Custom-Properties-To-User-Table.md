@@ -46,3 +46,10 @@ namespace Services.AuthAPI.Data
 }
 ```
 
+- Add Migration 
+
+```
+add-migration AddNameToAspNetUsers
+update-database
+```
+
