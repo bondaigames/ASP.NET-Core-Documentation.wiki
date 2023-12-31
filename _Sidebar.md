@@ -12,3 +12,5 @@
 * [Seed Database](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Seed-Database)
 * [Apply Migration](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Add-Migration)
 * [Get all and Get Coupon By ID](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Get-all-and-Get-Coupon-By-ID)
+* [Automapper](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/AutoMapper)
+* [Coupon API CRUD Endpoints](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Coupon-API-CRUD-Endpoints)
