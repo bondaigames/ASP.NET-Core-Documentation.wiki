@@ -34,3 +34,16 @@ builder.Services.AddSingleton(mapper);
 builder.Services.AddAutoMapper(AppDomain.CurrentDomain.GetAssemblies());
 
 ```
+
+- Add to constructor CouponAPIController
+
+```
+private IMapper _mapper;
+
+public CouponAPIController(AppDbContext db, IMapper mapper)
+{
+    _db = db;
+    _mapper = mapper;
+    _response = new ResponseDto();
+}
+```
