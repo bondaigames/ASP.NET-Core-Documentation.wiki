@@ -11,3 +11,4 @@
 * [Create Coupon API Database](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Create-Coupon-API-Database)
 * [Seed Database](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Seed-Database)
 * [Apply Migration](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Add-Migration)
+* [Get all and Get Coupon By ID](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Get-all-and-Get-Coupon-By-ID)
