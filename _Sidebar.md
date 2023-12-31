@@ -24,3 +24,5 @@
 * [Add Classes in Dto folder](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Add-Classes-in-Dto-folder)
 * [Configure JwtOptions](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Configure-JwtOptions)
 * [Create IAuth Service](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Create-IAuth-Service)
+* [Register Endpoint in Auth Service](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Register-Endpoint-In-Auth-Service)
+
