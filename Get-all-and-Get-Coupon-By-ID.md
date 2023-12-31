@@ -1,3 +1,29 @@
+- Create ResponseDto.cs
+
+```
+using System.Text.Json.Serialization;
+
+namespace Services.CouponAPI.Models.Dto
+{
+    public class ResponseDto
+    {
+        [JsonPropertyName("data")]
+        [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingDefault | JsonIgnoreCondition.WhenWritingNull)]
+        public object? Result { get; set; }
+        [JsonPropertyName("success")]
+        public bool IsSuccess { get; set; } = true;
+        [JsonPropertyName("message")]
+        [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingDefault | JsonIgnoreCondition.WhenWritingNull)]
+        public string? Message { get; set; }
+
+
+    }
+}
+```
+
+
+- Go to CouponAPIController.cs
+
 ```
 using Services.CouponAPI.Data;
 using Services.CouponAPI.Models;
