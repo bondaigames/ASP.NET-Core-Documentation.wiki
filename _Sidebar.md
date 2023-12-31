@@ -22,3 +22,4 @@
 * [Add Custom Properties To User Table](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Add-Custom-Properties-To-User-Table)
 * [Endpoints for Login and Register](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Endpoints-for-Login-and-Register)
 * [Add Classes in Dto folder](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Add-Classes-in-Dto-folder)
+
