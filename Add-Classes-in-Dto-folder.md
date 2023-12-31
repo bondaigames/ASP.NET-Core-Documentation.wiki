@@ -15,7 +15,7 @@ namespace Services.AuthAPI.Models.Dto
 
 ```
 
--- Create class RegistrationRequestDto.cs in Dto folder
+- Create class RegistrationRequestDto.cs in Dto folder
 
 ```
 namespace Services.AuthAPI.Models.Dto
@@ -30,7 +30,7 @@ namespace Services.AuthAPI.Models.Dto
 }
 ```
 
--- Create class LoginRequestDto.cs in Dto folder
+- Create class LoginRequestDto.cs in Dto folder
 
 ```
 namespace Services.AuthAPI.Models.Dto
