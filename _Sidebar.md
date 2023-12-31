@@ -14,3 +14,9 @@
 * [Get all and Get Coupon By ID](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Get-all-and-Get-Coupon-By-ID)
 * [Automapper](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/AutoMapper)
 * [Coupon API CRUD Endpoints](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Coupon-API-CRUD-Endpoints)
+
+** Auth API on ASP.NET CORE**
+
+* [Create new Auth API Project and add Nuget packages](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Create-new-Auth-API-Project-and-add-Nuget-packages)
+* [Add DbContext and Create Identity Tables](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Add-DbContext-and-Create-Identity-Tables)
+* [Add Custom Properties To User Table](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Add-Custom-Properties-To-User-Table)
