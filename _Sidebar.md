@@ -27,3 +27,4 @@
 * [Register Endpoint in Auth Service](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Register-Endpoint-In-Auth-Service)
 * [Register in Action](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Register-in-Action)
 * [Login in Action](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Login-in-Action)
+* [Generate JWT Token](https://github.com/bondaigames/ASP.NET-Core-Documentation/wiki/Generate-JWT-Token)
